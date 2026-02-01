@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10秒ストップチャレンジ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <h1>10秒ストップチャレンジ</h1>
+        <div id="timer">0.00</div>
+        <div id="hiddenTimer" style="display: none;">???</div>
+        <div id="status">スペースキーまたはボタンを押して開始</div>
+        <div id="result"></div>
+        <div id="score"></div>
+        <button id="startBtn">開始</button>
+        <button id="stopBtn" disabled>停止</button>
+        <div id="instructions">
+            <p>目標: ちょうど10.00秒でストップ！</p>
+            <p>最初の3秒間はタイマーが表示されますが、その後は非表示になります。</p>
+            <p>スペースキーでも操作できます。</p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

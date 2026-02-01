@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+#gameContainer {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 60px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    max-width: 600px;
+    width: 90%;
+}
+h1 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 30px;
+}
+#timer {
+    font-size: 120px;
+    font-weight: bold;
+    color: #f5576c;
+    margin: 40px 0;
+    font-family: 'Courier New', monospace;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#hiddenTimer {
+    font-size: 120px;
+    font-weight: bold;
+    color: #999;
+    margin: 40px 0;
+    font-family: 'Courier New', monospace;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#status {
+    font-size: 24px;
+    color: #666;
+    margin: 20px 0;
+    min-height: 30px;
+}
+#result {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 30px 0;
+    min-height: 50px;
+}
+#score {
+    font-size: 28px;
+    color: #333;
+    margin: 20px 0;
+}
+#startBtn, #stopBtn {
+    padding: 20px 60px;
+    font-size: 24px;
+    background: #f5576c;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 20px 10px;
+    transition: background 0.3s;
+}
+#startBtn:hover, #stopBtn:hover {
+    background: #d4465a;
+}
+#startBtn:disabled, #stopBtn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+#instructions {
+    font-size: 18px;
+    color: #666;
+    margin-top: 30px;
+    line-height: 1.6;
+}
+.perfect {
+    color: #00ff00;
+}
+.excellent {
+    color: #00ccff;
+}
+.good {
+    color: #ffaa00;
+}
+.bad {
+    color: #ff0000;
+}
